@@ -4,15 +4,34 @@
 
 Building scalable web applications and turning ideas into real-world products.
 
-## <img src="https://api.iconify.design/lucide/user-round.svg?color=%236098cf" width="24" /> About Me
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%238b5cf6" width="24" height="24" align="middle" alt="" /> About Me
 
-- <img src="https://api.iconify.design/lucide/map-pin.svg?color=%236098cf" width="16" /> Based in Tashkent, Uzbekistan
-- <img src="https://api.iconify.design/lucide/code-xml.svg?color=%236098cf" width="16" /> Full-stack web development
-- <img src="https://api.iconify.design/lucide/rocket.svg?color=%236098cf" width="16" /> Passionate about startups and product development
-- <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%236098cf" width="16" /> Exploring AI-powered software engineering
-- <img src="https://api.iconify.design/lucide/target.svg?color=%236098cf" width="16" /> Focused on building practical and scalable solutions
+<p>
+  <img src="https://api.iconify.design/lucide/map-pin.svg?color=%23ef4444" width="18" height="18" align="middle" alt="" />
+  &nbsp; Based in Tashkent, Uzbekistan
+</p>
 
-## <img src="https://api.iconify.design/lucide/layers.svg?color=%236098cf" width="24" /> Tech Stack
+<p>
+  <img src="https://api.iconify.design/lucide/code-xml.svg?color=%233b82f6" width="18" height="18" align="middle" alt="" />
+  &nbsp; Full-stack web development
+</p>
+
+<p>
+  <img src="https://api.iconify.design/lucide/rocket.svg?color=%23f59e0b" width="18" height="18" align="middle" alt="" />
+  &nbsp; Passionate about startups and product development
+</p>
+
+<p>
+  <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%238b5cf6" width="18" height="18" align="middle" alt="" />
+  &nbsp; Exploring AI-powered software engineering
+</p>
+
+<p>
+  <img src="https://api.iconify.design/lucide/target.svg?color=%2310b981" width="18" height="18" align="middle" alt="" />
+  &nbsp; Focused on building practical and scalable solutions
+</p>
+
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%233b82f6" width="24" height="24" align="middle" alt="" /> Tech Stack
 
 ### Frontend
 
@@ -44,9 +63,9 @@ Building scalable web applications and turning ideas into real-world products.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## <img src="https://api.iconify.design/lucide/folder-code.svg?color=%236098cf" width="24" /> Featured Projects
+## <img src="https://api.iconify.design/lucide/folder-code.svg?color=%23f59e0b" width="24" height="24" align="middle" alt="" /> Featured Projects
 
-### <img src="https://api.iconify.design/lucide/satellite.svg?color=%236098cf" width="20" /> LandWatch — Uzspace
+### <img src="https://api.iconify.design/lucide/satellite.svg?color=%2306b6d4" width="20" height="20" align="middle" alt="" /> LandWatch — Uzspace
 
 A geospatial web application for detecting potential construction-related changes in New Tashkent using satellite imagery.
 
@@ -56,7 +75,7 @@ A geospatial web application for detecting potential construction-related change
 
 ---
 
-### <img src="https://api.iconify.design/lucide/monitor.svg?color=%236098cf" width="20" /> POS Terminal V2
+### <img src="https://api.iconify.design/lucide/monitor.svg?color=%236366f1" width="20" height="20" align="middle" alt="" /> POS Terminal V2
 
 **Language:** TypeScript
 
@@ -64,7 +83,7 @@ A geospatial web application for detecting potential construction-related change
 
 ---
 
-### <img src="https://api.iconify.design/lucide/utensils.svg?color=%236098cf" width="20" /> Uzbite
+### <img src="https://api.iconify.design/lucide/utensils.svg?color=%23f97316" width="20" height="20" align="middle" alt="" /> Uzbite
 
 **Language:** TypeScript
 
@@ -72,13 +91,13 @@ A geospatial web application for detecting potential construction-related change
 
 ---
 
-### <img src="https://api.iconify.design/lucide/package.svg?color=%236098cf" width="20" /> OrderUz
+### <img src="https://api.iconify.design/lucide/package.svg?color=%2310b981" width="20" height="20" align="middle" alt="" /> OrderUz
 
 **Language:** TypeScript
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/IsMaN-programmer/OrderUz)
 
-## <img src="https://api.iconify.design/lucide/contact.svg?color=%236098cf" width="24" /> Connect With Me
+## <img src="https://api.iconify.design/lucide/contact.svg?color=%230ea5e9" width="24" height="24" align="middle" alt="" /> Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sardor-ismanov-a27b3b3a7/)
 [![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/IsMaN_Official)
