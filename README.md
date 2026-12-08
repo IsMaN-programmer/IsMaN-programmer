@@ -1,20 +1,18 @@
-# Hi, I'm IsMaN 👋
+# Hi, I'm Sardor Ismanov
 
 ### Full-Stack Developer | AI & Technology Enthusiast
 
 Building scalable web applications and turning ideas into real-world products.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sardor-ismanov-a27b3b3a7/)
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%236098cf" width="24" /> About Me
 
-## 👨‍💻 About Me
+- <img src="https://api.iconify.design/lucide/map-pin.svg?color=%236098cf" width="16" /> Based in Tashkent, Uzbekistan
+- <img src="https://api.iconify.design/lucide/code-xml.svg?color=%236098cf" width="16" /> Full-stack web development
+- <img src="https://api.iconify.design/lucide/rocket.svg?color=%236098cf" width="16" /> Passionate about startups and product development
+- <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%236098cf" width="16" /> Exploring AI-powered software engineering
+- <img src="https://api.iconify.design/lucide/target.svg?color=%236098cf" width="16" /> Focused on building practical and scalable solutions
 
-- 📍 Based in Tashkent, Uzbekistan
-- 💻 Full-stack web development
-- 🚀 Passionate about startups and product development
-- 🤖 Exploring AI-powered software engineering
-- 🎯 Focused on building practical and scalable solutions
-
-## 🛠️ Tech Stack
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%236098cf" width="24" /> Tech Stack
 
 ### Frontend
 
@@ -46,45 +44,48 @@ Building scalable web applications and turning ideas into real-world products.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 🚀 Featured Projects
+## <img src="https://api.iconify.design/lucide/folder-code.svg?color=%236098cf" width="24" /> Featured Projects
 
-### 🛰️ LandWatch — Uzspace
+### <img src="https://api.iconify.design/lucide/satellite.svg?color=%236098cf" width="20" /> LandWatch — Uzspace
 
 A geospatial web application for detecting potential construction-related changes in New Tashkent using satellite imagery.
 
 **Technologies:** TypeScript, Vite, Sentinel-2, GeoJSON
 
-[View repository →](https://github.com/IsMaN-programmer/Uzspace)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/IsMaN-programmer/Uzspace)
 
 ---
 
-### 🖥️ POS Terminal V2
+### <img src="https://api.iconify.design/lucide/monitor.svg?color=%236098cf" width="20" /> POS Terminal V2
 
 **Language:** TypeScript
 
-[View repository →](https://github.com/IsMaN-programmer/pos_terminal_v2)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/IsMaN-programmer/pos_terminal_v2)
 
 ---
 
-### 🍔 Uzbite
+### <img src="https://api.iconify.design/lucide/utensils.svg?color=%236098cf" width="20" /> Uzbite
 
 **Language:** TypeScript
 
-[View repository →](https://github.com/IsMaN-programmer/Uzbite)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/IsMaN-programmer/Uzbite)
 
 ---
 
-### 📦 OrderUz
+### <img src="https://api.iconify.design/lucide/package.svg?color=%236098cf" width="20" /> OrderUz
 
 **Language:** TypeScript
 
-[View repository →](https://github.com/IsMaN-programmer/OrderUz)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/IsMaN-programmer/OrderUz)
 
-## 🤝 Connect With Me
+## <img src="https://api.iconify.design/lucide/contact.svg?color=%236098cf" width="24" /> Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sardor-ismanov-a27b3b3a7/)
+[![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/IsMaN_Official)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IsMaN-programmer)
 
 ---
 
-*Build. Learn. Innovate.*
+<p align="center">
+  <i>Build. Learn. Innovate.</i>
+</p>
